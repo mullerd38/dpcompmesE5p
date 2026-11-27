@@ -14,7 +14,7 @@
 
 // ⚠️ BEFORE LAUNCH: fill in PROLIFIC_COMPLETION_CODE below
 const DATAPIPE_EXPERIMENT_ID = "18m6aaFsV8jT";   // DataPipe experiment of the pilot (Zenodo storage)
-const PROLIFIC_COMPLETION_CODE = "XXXXXXXX";     // from the new Prolific study
+const PROLIFIC_COMPLETION_CODE = "C4B65VYL";     // from the new Prolific study
 
 // Initialize jsPsych -----------------------------------------------------------------
 var jsPsych = initJsPsych({
