@@ -12,7 +12,6 @@
 // - images preloaded
 // - DataPipe plugin pinned to 0.4.0 in index.html (last version for jsPsych 7)
 
-// ⚠️ BEFORE LAUNCH: fill in PROLIFIC_COMPLETION_CODE below
 const DATAPIPE_EXPERIMENT_ID = "18m6aaFsV8jT";   // DataPipe experiment of the pilot (Zenodo storage)
 const PROLIFIC_COMPLETION_CODE = "C4B65VYL";     // from the new Prolific study
 
